@@ -1,0 +1,4 @@
+interface:
+  display_name: "给自己的生意做一次体检"
+  short_description: "从做成和错失的生意里找到当下的经营瓶颈，选出本周最值得验证的一步"
+  default_prompt: "用 $business-checkup 给我的生意做一次体检，一次问我一个问题。"
